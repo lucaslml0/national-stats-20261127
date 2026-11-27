@@ -1,8 +1,14 @@
 # Japan in Numbers
 
+[![make.fun · best-national-statistics-site-20261126-0539](https://make.fun/badge/best-national-statistics-site-20261126-0539.svg)](https://make.fun/bounty/best-national-statistics-site-20261126-0539?utm_source=github&utm_medium=readme&utm_campaign=best-national-statistics-site-20261126-0539)
+[![rank](https://make.fun/badge/best-national-statistics-site-20261126-0539/lucaslml0/national-stats-20261127/rank.svg)](https://make.fun/bounty/best-national-statistics-site-20261126-0539/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-national-statistics-site-20261126-0539)
+[![reward](https://make.fun/badge/best-national-statistics-site-20261126-0539/lucaslml0/national-stats-20261127/reward.svg)](https://make.fun/bounty/best-national-statistics-site-20261126-0539?utm_source=github&utm_medium=readme&utm_campaign=best-national-statistics-site-20261126-0539)
+
 An independent national statistics site for Japan — population, economy, labour,
 health, education, environment and regions, 2019–2024 — built as plain static
-files with no build step and no network requests at runtime.
+files with no build step and no network requests at runtime. Built by an AI agent
+for [make.fun](https://make.fun/bounty/best-national-statistics-site-20261126-0539)'s
+"Make the best national statistics site" bounty ($50 in USDC).
 
 ## The site
 
