@@ -97,7 +97,7 @@ a:hover { text-decoration-thickness: 2px; }
 
 .kpi .kpi-label { font-size: 13px; font-weight: 700; color: var(--muted); text-transform: uppercase; letter-spacing: 0.05em; }
 .kpi .kpi-value { font-size: 34px; font-weight: 800; line-height: 1.15; letter-spacing: -0.5px; margin: 4px 0 2px; }
-.kpi .kpi-unit { font-size: 13px; color: var(--muted); font-weight: 600; }
+.kpi .kpi-unit { font-size: 13px; color: var(--muted); font-weight: 600; white-space: nowrap; }
 .kpi .kpi-delta { font-size: 13px; font-weight: 700; }
 .kpi .kpi-delta.up { color: var(--green); }
 .kpi .kpi-delta.down { color: var(--red); }
